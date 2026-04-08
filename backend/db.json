@@ -1,0 +1,659 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Nike Sportswear Club Fleece Pullover Hoodie",
+      "category": "Clothing",
+      "price": 65,
+      "description": "Soft fleece hoodie for everyday wear with classic Nike Sportswear styling.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/njqltik2pun0qj9nhoor/M%2BNSW%2BCLUB%2BHOODIE%2BPO%2BBB.png",
+      "stock": 48,
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "name": "Nike Sportswear Futura Logo T-Shirt",
+      "category": "Clothing",
+      "price": 30,
+      "description": "Lightweight cotton tee with bold front Nike logo for daily outfits.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 72,
+      "rating": 4.7
+    },
+    {
+      "id": 3,
+      "name": "Nike Club Woven Flow Shorts",
+      "category": "Clothing",
+      "price": 55,
+      "description": "Relaxed woven shorts with breathable lining and easy everyday comfort.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c5790bd8-4caa-45e1-8baa-ce3f16717254/M%2BNK%2BCLUB%2BFLOW%2BSHORT.png",
+      "stock": 40,
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "name": "Nike Sportswear Club Fleece Joggers",
+      "category": "Clothing",
+      "price": 60,
+      "description": "Tapered fleece joggers designed for casual comfort and a clean athletic look.",
+      "image": "https://content.stylitics.com/images/items/4443406",
+      "stock": 54,
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "name": "Nike Life Fatigue Pants",
+      "category": "Clothing",
+      "price": 95,
+      "description": "Utility-inspired Nike pants with roomy fit and durable everyday fabric.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 22,
+      "rating": 4.5
+    },
+    {
+      "id": 6,
+      "name": "Nike Club Full-Zip Fleece Hoodie",
+      "category": "Clothing",
+      "price": 75,
+      "description": "Full-zip fleece hoodie with soft brushed interior and classic Nike logo.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 36,
+      "rating": 4.8
+    },
+    {
+      "id": 7,
+      "name": "Nike Dri-FIT Training T-Shirt",
+      "category": "Clothing",
+      "price": 35,
+      "description": "Sweat-wicking performance tee for gym sessions and active daily wear.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 63,
+      "rating": 4.6
+    },
+    {
+      "id": 8,
+      "name": "Nike Sportswear Essential Tee",
+      "category": "Clothing",
+      "price": 32,
+      "description": "Everyday essentials tee with soft feel and easy standard fit.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 58,
+      "rating": 4.5
+    },
+    {
+      "id": 9,
+      "name": "Nike Club Fleece Crew Sweatshirt",
+      "category": "Clothing",
+      "price": 58,
+      "description": "Classic crewneck sweatshirt with brushed fleece softness and minimal branding.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/njqltik2pun0qj9nhoor/M%2BNSW%2BCLUB%2BHOODIE%2BPO%2BBB.png",
+      "stock": 33,
+      "rating": 4.6
+    },
+    {
+      "id": 10,
+      "name": "Nike Club French Terry Shorts",
+      "category": "Clothing",
+      "price": 45,
+      "description": "Soft French terry shorts built for relaxed comfort and casual streetwear looks.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c5790bd8-4caa-45e1-8baa-ce3f16717254/M%2BNK%2BCLUB%2BFLOW%2BSHORT.png",
+      "stock": 46,
+      "rating": 4.4
+    },
+    {
+      "id": 11,
+      "name": "Nike Windrunner Hooded Jacket",
+      "category": "Clothing",
+      "price": 110,
+      "description": "Lightweight hooded jacket inspired by the iconic Nike Windrunner silhouette.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 18,
+      "rating": 4.7
+    },
+    {
+      "id": 12,
+      "name": "Nike Sportswear Club Knit Joggers",
+      "category": "Clothing",
+      "price": 62,
+      "description": "Smooth knit joggers with tapered legs for sporty everyday outfits.",
+      "image": "https://content.stylitics.com/images/items/4443406",
+      "stock": 39,
+      "rating": 4.5
+    },
+    {
+      "id": 13,
+      "name": "Nike One High-Waisted Leggings",
+      "category": "Clothing",
+      "price": 55,
+      "description": "Supportive leggings with a high-rise fit made for training and lifestyle use.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 42,
+      "rating": 4.8
+    },
+    {
+      "id": 14,
+      "name": "Nike Phoenix Fleece Oversized Hoodie",
+      "category": "Clothing",
+      "price": 80,
+      "description": "Oversized Nike fleece hoodie delivering cozy warmth and street-ready style.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/njqltik2pun0qj9nhoor/M%2BNSW%2BCLUB%2BHOODIE%2BPO%2BBB.png",
+      "stock": 28,
+      "rating": 4.7
+    },
+    {
+      "id": 15,
+      "name": "Nike Sportswear Max90 T-Shirt",
+      "category": "Clothing",
+      "price": 40,
+      "description": "Relaxed Max90 fit tee with a structured drape and clean Nike branding.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 51,
+      "rating": 4.5
+    },
+    {
+      "id": 16,
+      "name": "Nike Solo Swoosh Fleece Pants",
+      "category": "Clothing",
+      "price": 88,
+      "description": "Premium fleece pants with understated Swoosh styling and roomy comfort.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 24,
+      "rating": 4.6
+    },
+    {
+      "id": 17,
+      "name": "Nike Academy Dri-FIT Track Jacket",
+      "category": "Clothing",
+      "price": 70,
+      "description": "Slim athletic track jacket with Dri-FIT performance fabric for movement.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 29,
+      "rating": 4.4
+    },
+    {
+      "id": 18,
+      "name": "Nike Club Cargo Shorts",
+      "category": "Clothing",
+      "price": 58,
+      "description": "Utility-style Nike cargo shorts with extra pockets and relaxed fit.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c5790bd8-4caa-45e1-8baa-ce3f16717254/M%2BNK%2BCLUB%2BFLOW%2BSHORT.png",
+      "stock": 31,
+      "rating": 4.3
+    },
+    {
+      "id": 19,
+      "name": "Nike Running Dri-FIT Tank",
+      "category": "Clothing",
+      "price": 33,
+      "description": "Breathable sleeveless top made for running, cardio, and hot-weather training.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 34,
+      "rating": 4.4
+    },
+    {
+      "id": 20,
+      "name": "Nike Tech Fleece Joggers",
+      "category": "Clothing",
+      "price": 120,
+      "description": "Modern slim-fit joggers made with lightweight Tech Fleece insulation.",
+      "image": "https://content.stylitics.com/images/items/4443406",
+      "stock": 20,
+      "rating": 4.9
+    },
+    {
+      "id": 21,
+      "name": "Nike Tech Fleece Full-Zip Hoodie",
+      "category": "Clothing",
+      "price": 135,
+      "description": "Signature Tech Fleece zip hoodie with streamlined fit and lightweight warmth.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 19,
+      "rating": 4.9
+    },
+    {
+      "id": 22,
+      "name": "Nike Sportswear Club Long-Sleeve T-Shirt",
+      "category": "Clothing",
+      "price": 38,
+      "description": "Long-sleeve everyday tee with soft cotton fabric and timeless Nike look.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 43,
+      "rating": 4.5
+    },
+    {
+      "id": 23,
+      "name": "Nike Challenger Running Shorts",
+      "category": "Clothing",
+      "price": 42,
+      "description": "Versatile running shorts with lightweight feel and easy movement.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c5790bd8-4caa-45e1-8baa-ce3f16717254/M%2BNK%2BCLUB%2BFLOW%2BSHORT.png",
+      "stock": 38,
+      "rating": 4.6
+    },
+    {
+      "id": 24,
+      "name": "Nike Dri-FIT Academy Pants",
+      "category": "Clothing",
+      "price": 50,
+      "description": "Slim training pants with sweat-wicking fabric and zippered ankle openings.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 41,
+      "rating": 4.4
+    },
+    {
+      "id": 25,
+      "name": "Nike Therma-FIT Winter Hoodie",
+      "category": "Clothing",
+      "price": 90,
+      "description": "Warm Therma-FIT hoodie designed to keep comfort high in cooler weather.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/njqltik2pun0qj9nhoor/M%2BNSW%2BCLUB%2BHOODIE%2BPO%2BBB.png",
+      "stock": 26,
+      "rating": 4.7
+    },
+    {
+      "id": 26,
+      "name": "Nike Air Women's Fleece Pants",
+      "category": "Clothing",
+      "price": 72,
+      "description": "Women's Nike fleece pants with relaxed shape and soft brushed fabric.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 27,
+      "rating": 4.6
+    },
+    {
+      "id": 27,
+      "name": "Nike Essential Running Jacket",
+      "category": "Clothing",
+      "price": 98,
+      "description": "Lightweight running jacket offering protection against wind and light rain.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 17,
+      "rating": 4.5
+    },
+    {
+      "id": 28,
+      "name": "Nike Sportswear Club Jersey Shorts",
+      "category": "Clothing",
+      "price": 36,
+      "description": "Soft jersey shorts for lounging, travel, and casual daily wear.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c5790bd8-4caa-45e1-8baa-ce3f16717254/M%2BNK%2BCLUB%2BFLOW%2BSHORT.png",
+      "stock": 49,
+      "rating": 4.3
+    },
+    {
+      "id": 29,
+      "name": "Nike Swoosh Graphic Tee",
+      "category": "Clothing",
+      "price": 34,
+      "description": "Graphic tee with iconic Swoosh print suited for easy everyday styling.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 57,
+      "rating": 4.5
+    },
+    {
+      "id": 30,
+      "name": "Nike Zenvy Rib Leggings",
+      "category": "Clothing",
+      "price": 68,
+      "description": "Flexible ribbed leggings offering stretch support and a flattering silhouette.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 30,
+      "rating": 4.7
+    },
+    {
+      "id": 31,
+      "name": "Nike Club Half-Zip Fleece Top",
+      "category": "Clothing",
+      "price": 78,
+      "description": "Half-zip fleece top that layers easily and keeps a clean athletic look.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 23,
+      "rating": 4.6
+    },
+    {
+      "id": 32,
+      "name": "Nike Everyday Training Tee",
+      "category": "Clothing",
+      "price": 29,
+      "description": "Easy training tee for workouts, walking, and daily active use.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/jnighv6j24navz8l7xa5/M%2BNSW%2BTEE%2BICON%2BFUTURA.png",
+      "stock": 64,
+      "rating": 4.4
+    },
+    {
+      "id": 33,
+      "name": "Nike Tempo Running Shorts",
+      "category": "Clothing",
+      "price": 38,
+      "description": "Light running shorts built for comfort, airflow, and unrestricted stride.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c5790bd8-4caa-45e1-8baa-ce3f16717254/M%2BNK%2BCLUB%2BFLOW%2BSHORT.png",
+      "stock": 35,
+      "rating": 4.6
+    },
+    {
+      "id": 34,
+      "name": "Nike Club Open-Hem Pants",
+      "category": "Clothing",
+      "price": 64,
+      "description": "Open-hem Nike pants with relaxed sporty style and day-long comfort.",
+      "image": "https://content.stylitics.com/images/items/27238030",
+      "stock": 25,
+      "rating": 4.4
+    },
+    {
+      "id": 35,
+      "name": "Nike Primary Fleece Hoodie",
+      "category": "Clothing",
+      "price": 82,
+      "description": "Daily wear fleece hoodie with soft warmth and understated performance style.",
+      "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/njqltik2pun0qj9nhoor/M%2BNSW%2BCLUB%2BHOODIE%2BPO%2BBB.png",
+      "stock": 21,
+      "rating": 4.7
+    },
+    {
+      "id": 36,
+      "name": "Nike Tech Woven Track Jacket",
+      "category": "Clothing",
+      "price": 115,
+      "description": "Sporty woven track jacket with sleek Nike Tech styling and light protection.",
+      "image": "https://content.stylitics.com/images/items/25466213",
+      "stock": 16,
+      "rating": 4.6
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer": "Azizbek Karimov",
+      "email": "azizbek@example.com",
+      "phone": "+998901112233",
+      "address": "Chilonzor, Tashkent",
+      "product": "Nike Sportswear Club Fleece Pullover Hoodie x1, Nike Club Woven Flow Shorts x1",
+      "amount": 120,
+      "date": "2026-03-14",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": 1,
+          "quantity": 1
+        },
+        {
+          "productId": 3,
+          "quantity": 1
+        }
+      ],
+      "total": 120
+    },
+    {
+      "id": 2,
+      "customer": "Madina Yuldasheva",
+      "email": "madina@example.com",
+      "phone": "+998909998877",
+      "address": "Yunusobod, Tashkent",
+      "product": "Nike One High-Waisted Leggings x2, Nike Phoenix Fleece Oversized Hoodie x1",
+      "amount": 190,
+      "date": "2026-03-16",
+      "status": "processing",
+      "items": [
+        {
+          "productId": 13,
+          "quantity": 2
+        },
+        {
+          "productId": 14,
+          "quantity": 1
+        }
+      ],
+      "total": 190
+    },
+    {
+      "id": 3,
+      "customer": "Javohir Rustamov",
+      "email": "javohir@example.com",
+      "phone": "+998933334455",
+      "address": "Sergeli, Tashkent",
+      "product": "Nike Tech Fleece Joggers x1, Nike Tech Fleece Full-Zip Hoodie x1",
+      "amount": 255,
+      "date": "2026-03-19",
+      "status": "shipped",
+      "items": [
+        {
+          "productId": 20,
+          "quantity": 1
+        },
+        {
+          "productId": 21,
+          "quantity": 1
+        }
+      ],
+      "total": 255
+    },
+    {
+      "id": 4,
+      "customer": "Shahzoda Mamatova",
+      "email": "shahzoda@example.com",
+      "phone": "+998977771122",
+      "address": "Samarkand city",
+      "product": "Nike Sportswear Futura Logo T-Shirt x2, Nike Sportswear Club Knit Joggers x1",
+      "amount": 122,
+      "date": "2026-03-21",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": 2,
+          "quantity": 2
+        },
+        {
+          "productId": 12,
+          "quantity": 1
+        }
+      ],
+      "total": 122
+    },
+    {
+      "id": 5,
+      "customer": "Bekzod Tursunov",
+      "email": "bekzod@example.com",
+      "phone": "+998901010101",
+      "address": "Andijan city",
+      "product": "Nike Club Full-Zip Fleece Hoodie x1, Nike Club Cargo Shorts x1, Nike Dri-FIT Training T-Shirt x1",
+      "amount": 168,
+      "date": "2026-03-24",
+      "status": "pending",
+      "items": [
+        {
+          "productId": 6,
+          "quantity": 1
+        },
+        {
+          "productId": 18,
+          "quantity": 1
+        },
+        {
+          "productId": 7,
+          "quantity": 1
+        }
+      ],
+      "total": 168
+    },
+    {
+      "id": 6,
+      "customer": "Dilnoza Qodirova",
+      "email": "dilnoza@example.com",
+      "phone": "+998935556677",
+      "address": "Bukhara city",
+      "product": "Nike Air Women's Fleece Pants x1, Nike Zenvy Rib Leggings x1, Nike Sportswear Essential Tee x1",
+      "amount": 172,
+      "date": "2026-03-26",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": 26,
+          "quantity": 1
+        },
+        {
+          "productId": 30,
+          "quantity": 1
+        },
+        {
+          "productId": 8,
+          "quantity": 1
+        }
+      ],
+      "total": 172
+    },
+    {
+      "id": 7,
+      "customer": "Muhammadali Sobirov",
+      "email": "muhammadali@example.com",
+      "phone": "+998911234321",
+      "address": "Namangan city",
+      "product": "Nike Windrunner Hooded Jacket x1, Nike Sportswear Max90 T-Shirt x1",
+      "amount": 150,
+      "date": "2026-03-28",
+      "status": "shipped",
+      "items": [
+        {
+          "productId": 11,
+          "quantity": 1
+        },
+        {
+          "productId": 15,
+          "quantity": 1
+        }
+      ],
+      "total": 150
+    },
+    {
+      "id": 8,
+      "customer": "Oybek Nematov",
+      "email": "oybek@example.com",
+      "phone": "+998998887766",
+      "address": "Fergana city",
+      "product": "Nike Club French Terry Shorts x2, Nike Swoosh Graphic Tee x2",
+      "amount": 158,
+      "date": "2026-03-30",
+      "status": "processing",
+      "items": [
+        {
+          "productId": 10,
+          "quantity": 2
+        },
+        {
+          "productId": 29,
+          "quantity": 2
+        }
+      ],
+      "total": 158
+    },
+    {
+      "id": 9,
+      "customer": "Nilufar Abdugafurova",
+      "email": "nilufar@example.com",
+      "phone": "+998907654321",
+      "address": "Jizzakh city",
+      "product": "Nike Primary Fleece Hoodie x1, Nike Club Half-Zip Fleece Top x1",
+      "amount": 160,
+      "date": "2026-04-01",
+      "status": "pending",
+      "items": [
+        {
+          "productId": 35,
+          "quantity": 1
+        },
+        {
+          "productId": 31,
+          "quantity": 1
+        }
+      ],
+      "total": 160
+    },
+    {
+      "id": 10,
+      "customer": "Sardor Hamroyev",
+      "email": "sardor@example.com",
+      "phone": "+998944443322",
+      "address": "Navoiy city",
+      "product": "Nike Challenger Running Shorts x1, Nike Running Dri-FIT Tank x2, Nike Essential Running Jacket x1",
+      "amount": 206,
+      "date": "2026-04-03",
+      "status": "shipped",
+      "items": [
+        {
+          "productId": 23,
+          "quantity": 1
+        },
+        {
+          "productId": 19,
+          "quantity": 2
+        },
+        {
+          "productId": 27,
+          "quantity": 1
+        }
+      ],
+      "total": 206
+    },
+    {
+      "id": 11,
+      "customer": "Zarina Ismoilova",
+      "email": "zarina@example.com",
+      "phone": "+998932221144",
+      "address": "Urgench city",
+      "product": "Nike Tempo Running Shorts x1, Nike Everyday Training Tee x1, Nike One High-Waisted Leggings x1",
+      "amount": 122,
+      "date": "2026-04-05",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": 33,
+          "quantity": 1
+        },
+        {
+          "productId": 32,
+          "quantity": 1
+        },
+        {
+          "productId": 13,
+          "quantity": 1
+        }
+      ],
+      "total": 122
+    },
+    {
+      "id": 12,
+      "customer": "Sherzod Polvonov",
+      "email": "sherzod@example.com",
+      "phone": "+998909090909",
+      "address": "Karshi city",
+      "product": "Nike Tech Woven Track Jacket x1, Nike Dri-FIT Academy Pants x1, Nike Sportswear Club Long-Sleeve T-Shirt x1",
+      "amount": 203,
+      "date": "2026-04-06",
+      "status": "processing",
+      "items": [
+        {
+          "productId": 36,
+          "quantity": 1
+        },
+        {
+          "productId": 24,
+          "quantity": 1
+        },
+        {
+          "productId": 22,
+          "quantity": 1
+        }
+      ],
+      "total": 203
+    }
+  ],
+  "admins": [
+    {
+      "id": "1",
+      "name": "Supper Admin",
+      "role": "Super Admin",
+      "username": "admin",
+      "password": "admin123"
+    }
+  ]
+}
